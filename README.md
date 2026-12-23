@@ -6,8 +6,8 @@ Canonnect je digitalna platforma namijenjena korisnicima i vlasnicima Canon Powe
 
 ## Članovi tima
 
+- Ivona Dabović 
 - Irena Selčanin
-- Ivona Dabović
 
 ## Trenutne funkcionalnosti
 
